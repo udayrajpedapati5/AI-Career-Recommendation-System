@@ -1,17 +1,19 @@
 # AI Career Recommendation System
 
-## Run locally
+## Overview
+This project is a simple AI-based career recommendation system built using Python and Streamlit. It suggests career paths based on user-selected skills, interests, and experience level.
 
-Install dependencies:
+## Features
+- Dropdown-based user input (skills, interests, experience)
+- Recommendation engine using dataset matching
+- Simple and interactive UI using Streamlit
 
-pip install -r requirements.txt
+## Project Structure
+- app.py: Streamlit frontend
+- recommender.py: Recommendation logic
+- careers.csv: Dataset for recommendations
+- requirements.txt: Dependencies
 
-Start the application:
+## Installation
 
-streamlit run app.py
-
-## Project structure
-
-- app.py: Streamlit user interface
-- recommender.py: Recommendation engine
-- careers.csv: Dataset
+1. Clone the repository:
